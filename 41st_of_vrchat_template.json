@@ -1,0 +1,186 @@
+{
+  "name": "41st of VRChat",
+  "icon": null,
+  "features": [],
+  "region": "europe",
+  "afk_channel_id": null,
+  "afk_timeout": 300,
+  "verification_level": 1,
+  "default_message_notifications": 1,
+  "explicit_content_filter": 2,
+  "roles": [],
+  "channels": [
+    {
+      "name": "Willkommen & Verwaltung",
+      "type": "GUILD_CATEGORY",
+      "channels": [
+        {
+          "name": "📜│regeln",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "👋│willkommen",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🎭│rollen-auswahl",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "❓│faq",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🛡️│server-support",
+          "type": "GUILD_TEXT"
+        }
+      ]
+    },
+    {
+      "name": "Informationszentrum",
+      "type": "GUILD_CATEGORY",
+      "channels": [
+        {
+          "name": "📢│ankündigungen",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "📰│missionsberichte",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "📖│galaktisches-archiv",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🗺️│einsatzkarten",
+          "type": "GUILD_TEXT"
+        }
+      ]
+    },
+    {
+      "name": "Kommandostruktur",
+      "type": "GUILD_CATEGORY",
+      "channels": [
+        {
+          "name": "🎖️│befehle-des-generals",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "📝│einsatzplanung",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "📊│soldatenstatus",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "📂│aktenarchiv",
+          "type": "GUILD_TEXT"
+        }
+      ]
+    },
+    {
+      "name": "Rollenspiel",
+      "type": "GUILD_CATEGORY",
+      "channels": [
+        {
+          "name": "🌌│galaktischer-rat",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🪐│kampffronten",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🚀│republik-flotte",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🛡️│basis-alltag",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🌳│kashyyyk-frontlinie",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🌆│coruscant-distrikt-1313",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🏜️│tatooine-außenposten",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "❄️│hoth-lager",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🏯│felucia-dschungel",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🔮│sondermissionen",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🎤│rp-kommandozentrale",
+          "type": "GUILD_VOICE"
+        },
+        {
+          "name": "🔊│rp-feldkommunikation",
+          "type": "GUILD_VOICE"
+        },
+        {
+          "name": "🛰️│rp-flottenfunk",
+          "type": "GUILD_VOICE"
+        }
+      ]
+    },
+    {
+      "name": "OOC",
+      "type": "GUILD_CATEGORY",
+      "channels": [
+        {
+          "name": "💬│cantina",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🎮│gaming-lounge",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🎶│musik-lounge",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🎨│fan-art",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "📷│screenshot-halle",
+          "type": "GUILD_TEXT"
+        }
+      ]
+    },
+    {
+      "name": "Geheim",
+      "type": "GUILD_CATEGORY",
+      "channels": [
+        {
+          "name": "🕵️│sonderkommando",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "🌀│order-66-archiv",
+          "type": "GUILD_TEXT"
+        },
+        {
+          "name": "👽│feindliche-kanäle",
+          "type": "GUILD_TEXT"
+        }
+      ]
+    }
+  ]
+}
